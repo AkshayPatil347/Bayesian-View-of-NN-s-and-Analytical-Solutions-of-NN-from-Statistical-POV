@@ -1,0 +1,1 @@
+# Bayesian-View-of-NN-s-and-Analytical-Solutions-of-NN-from-Statistical-POV
