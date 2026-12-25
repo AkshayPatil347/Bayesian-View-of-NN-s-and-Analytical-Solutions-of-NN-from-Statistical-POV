@@ -12,7 +12,7 @@ https://www.researchgate.net/publication/414266817_Bayesian_View_of_Neural_Netwo
 
 
 Batch Norm and Layer Norm for Higher Order Momnets itself can act as Lagrangian activation function Strategy in deep NN
-(Some approaches work on par with feedforward NN)
+(Some approaches here , work on par with feedforward NN)
 Batch Norm -> Leads to NonParametric Setup where the weights increase with number of classifiers , and Layer Norm -> Leads to Parametric kind
 of setup where the weights depends on the dimensions d and not number of datapoints , both should perform the same theoritically , but better
 to go for Layer Norm to save compute ...
