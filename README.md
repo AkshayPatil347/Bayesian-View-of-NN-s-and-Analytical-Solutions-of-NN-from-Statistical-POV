@@ -1,6 +1,7 @@
 # Bayesian-View-of-NN-s-and-Analytical-Solutions-of-NN-from-Statistical-POV
 
 This is the code implementation of the research 
+
 Bayesian View of Neural Networks and Statistical Point of View to Representation Learning.
 September 2026
 DOI: 10.13140/RG.2.2.19820.12166
