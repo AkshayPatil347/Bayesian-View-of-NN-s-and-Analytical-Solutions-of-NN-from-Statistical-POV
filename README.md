@@ -70,6 +70,7 @@ LayerMomentMatchingNetwork ->
 Epoch: 5 / 500 Train Loss :0.02232372 Train Accuracy : 0.5094 Val Accuracy : 0.4219 Classification_Loss:0.0223 mom_loss : 6.887509691776657e-06 Later Overfits...
 
 LayerMomentMatchingNetworkNormalizedWeights ->
+Epoch: 7 / 500 Train Loss :0.02692399 Train Accuracy : 0.4708 Val Accuracy : 0.4048 Classification_Loss:0.0269 mom_loss : 0.001331915501970409
 
 
 PerChannelMomentMatchingNetworkCase1 ->
