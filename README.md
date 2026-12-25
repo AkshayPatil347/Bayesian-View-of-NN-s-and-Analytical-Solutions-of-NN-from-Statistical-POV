@@ -8,6 +8,7 @@ DOI: 10.13140/RG.2.2.19820.12166
 LicenseCC BY 4.0
 Akshay Patil
 
+https://www.researchgate.net/publication/414266817_Bayesian_View_of_Neural_Networks_and_Statistical_Point_of_View_to_Representation_Learning
 
 
 Batch Norm and Layer Norm for Higher Order Momnets itself can act as Lagrangian activation function Strategy in deep NN
